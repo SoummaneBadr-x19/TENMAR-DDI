@@ -1,0 +1,13 @@
+# React
+Front-End/node_modules/
+Front-End/dist/
+
+# ASP.NET Core
+**/.vs/
+**/bin/
+**/obj/
+**/*.csproj.user
+
+# Fichiers sensibles
+**/.env
+**/appsettings.Development.json
